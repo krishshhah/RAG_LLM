@@ -1,0 +1,16 @@
+# Core LlamaIndex
+llama-index
+
+# Ollama LLM plugin for LlamaIndex
+llama-index-llms-ollama
+
+# Embeddings via HuggingFace (sentence-transformers under the hood)
+llama-index-embeddings-huggingface
+sentence-transformers
+transformers
+
+# Misc
+torch
+python-dotenv
+
+# For Vector files 
